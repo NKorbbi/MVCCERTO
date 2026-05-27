@@ -1,0 +1,43 @@
+npm init -y 
+ npm i ts-node
+npm i express mysql2 dotenv @types/express @types/node  
+tsc --init
+
+
+MVC
+
+MODEL CRIAR LISTAR ALTERAR DELETAR
+CONTROLLER
+ROTAS
+SERVIDOR
+
+FRONT CRIAR LISTAR ALTERAR DELETAR
+
+.env
+DB_HOST=127.0.0.1
+DB_USER=root
+DB_PASSWORD=aluno
+DB_DATABASE=crud_ts
+DB_PORT=3302
+
+PARA RODAR O SERVIDOR UTILIZAR O COMANDO 
+
+    npx ts-node src/app.ts
+
+mysql2
+
+create database crud_ts;
+use crud_ts;
+
+
+
+
+
+
+
+
+create table produtos(
+id int auto_increment primary key,
+nome varchar(255) not null,
+preco decimal(10,2) not null
+);
